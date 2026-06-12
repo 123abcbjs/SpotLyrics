@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SpotLyrics</string>
+    <string name="notification_listener_label">SpotLyrics Spotify 播放读取</string>
+</resources>
